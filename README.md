@@ -319,19 +319,19 @@ The permissive test policy used during development was removed.
 
 
 #### Grafana Dashboard Mockup
-![Grafana_Dashboard](docs/screenshots/grafana-dashboard.png)
+![Grafana Dashboard](docs/screenshots/grafana-dashboard.jpg)
 
 #### IOT Rule SQL
-![Grafana_Dashboard](docs/screenshots/IOT-rue-SQL.png)
+![IOT Rule SQL](docs/screenshots/IOT-rue-SQL.jpg)
 
 #### S3 Buckets
-![Grafana_Dashboard](docs/screenshots/S3-Buckets.png)
+![S3 Buckets](docs/screenshots/S3-Buckets.jpg)
 
 #### Glue Job
-![Grafana_Dashboard](docs/screenshots/glue-job.png)
+![Glue Jobs](docs/screenshots/glue-job.jpg)
 
 #### Athena query result
-![Grafana_Dashboard](docs/screenshots/Athena.png)
+![Athena Query Result](docs/screenshots/Athena.jpg)
 
 
 # Troubleshooting and Known Limitations
