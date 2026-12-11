@@ -214,7 +214,7 @@ All settings come from environment variables (`config.py`). On the Pi they live 
 
 ```bash
 sudo raspi-config nonint do_spi 0 && sudo reboot      # once: enable SPI
-git clone <repo-url> && cd Smart-GreenHouse/edge
+git clone https://github.com/Rohina2/Smart-GreenHouse && cd Smart-GreenHouse/edge
 bash install.sh                  # venv, env file with a random API_KEY, systemd service enabled at boot
 journalctl -u greenhouse -f      # live log with every action and its reason
 sudo systemctl restart greenhouse
