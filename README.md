@@ -3,7 +3,7 @@ A small-scale smart greenhouse kit built around a Raspberry Pi 5 that measures a
 
 # Solution Overview
 ## Architecture
-<img width="2720" height="1840" alt="smart_greenhouse_architecture_v2 (1)" src="https://github.com/user-attachments/assets/d0a1d6bc-234b-4ea3-906c-537716f0f84f" />
+![Architecture](docs/img/smart_greenhouse_architecture_v2.png)
 
 
 # List of Components
@@ -320,7 +320,7 @@ The permissive test policy used during development was removed.
 
 # Screenshots
 ## Grafana Dashboard Mockup
-
+![Grafana_Dashboard](docs/screenshots/.png)
 
 ## IOT Rule SQL
 <img width="522" height="147" alt="IOT rule SQL" src="https://github.com/user-attachments/assets/5cf0e65b-5a60-4801-b42e-a920b3e82393" />
