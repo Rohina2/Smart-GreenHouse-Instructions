@@ -318,21 +318,20 @@ The permissive test policy used during development was removed.
 | Nightly runs on Dec 8, 9 and 10 | ![Nightly runs](docs/img/d3-glue-nightly-runs.png) |
 
 
-# Screenshots
-## Grafana Dashboard Mockup
-![Grafana_Dashboard](docs/screenshots/.png)
+#### Grafana Dashboard Mockup
+![Grafana_Dashboard](docs/screenshots/grafana-dashboard.png)
 
-## IOT Rule SQL
-<img width="522" height="147" alt="IOT rule SQL" src="https://github.com/user-attachments/assets/5cf0e65b-5a60-4801-b42e-a920b3e82393" />
+#### IOT Rule SQL
+![Grafana_Dashboard](docs/screenshots/IOT-rue-SQL.png)
 
-## S3 Buckets
-<img width="977" height="175" alt="S3 Buckets" src="https://github.com/user-attachments/assets/e7f426d4-5e4a-43bf-96e1-3fc00575bdf2" />
+#### S3 Buckets
+![Grafana_Dashboard](docs/screenshots/S3-Buckets.png)
 
-## Glue Job
-<img width="910" height="400" alt="glue job" src="https://github.com/user-attachments/assets/5c6f4f0c-8175-455c-8d45-e030203abc90" />
+#### Glue Job
+![Grafana_Dashboard](docs/screenshots/glue-job.png)
 
-## Athena query result
-<img width="1372" height="447" alt="Athena" src="https://github.com/user-attachments/assets/26d33f37-74e2-46e9-84eb-53dd93d912d1" />
+#### Athena query result
+![Grafana_Dashboard](docs/screenshots/Athena.png)
 
 
 # Troubleshooting and Known Limitations
