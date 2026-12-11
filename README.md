@@ -320,7 +320,7 @@ The permissive test policy used during development was removed.
 
 # Screenshots
 ## Grafana Dashboard Mockup
-<img width="1536" height="2408" alt="grafana dashboard mockup" src="https://github.com/user-attachments/assets/895d4e2b-c7e3-4ef1-ab7d-7558a308b119" />
+
 
 ## IOT Rule SQL
 <img width="522" height="147" alt="IOT rule SQL" src="https://github.com/user-attachments/assets/5cf0e65b-5a60-4801-b42e-a920b3e82393" />
