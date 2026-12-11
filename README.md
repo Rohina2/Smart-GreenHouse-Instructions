@@ -322,7 +322,7 @@ The permissive test policy used during development was removed.
 ![Grafana Dashboard](docs/screenshots/grafana-dashboard.jpg)
 
 #### IOT Rule SQL
-![IOT Rule SQL](docs/screenshots/IOT-rue-SQL.jpg)
+![IOT Rule SQL](docs/screenshots/IOT-rule-SQL.jpg)
 
 #### S3 Buckets
 ![S3 Buckets](docs/screenshots/S3-Buckets.jpg)
