@@ -1,4 +1,7 @@
-# Smart Green House
+# RD Smart GreenHouse
+
+<img src="docs/img/logo.png" alt="RD Smart GreenHouse logo: a greenhouse with a sprout and the sun" width="140">
+
 A small-scale smart greenhouse kit built around a Raspberry Pi 5 that measures air temperature and soil moisture, waters and ventilates automatically, streams telemetry to AWS IoT Core every 5 s, stores it for analytics, and shows everything on a Grafana dashboard.
 
 **Bringing a new unit online?** Follow [Provision a New Unit](#provision-a-new-unit). It needs only the Device ID printed on the box.
@@ -41,6 +44,26 @@ Prices in CAD. Items marked *est.* were supplied by Champlain College; their pri
 | Amazon EC2 + Elastic IP | Grafana server |
 | Grafana OSS (Athena and MQTT plugins) | Dashboard, alarms and the "Water now" button |
 | GitHub | Repository, Git Flow and pull requests; the teacher is a collaborator |
+
+# Product Identity
+
+**RD Smart GreenHouse** is our team's product name. The logo, a greenhouse sheltering a sprout under the sun, is our own design (`docs/img/logo.svg`; the original sketch is `docs/img/logo-original.jpg`).
+
+| Device label (90 x 50 mm, on the greenhouse) | Quick-start card (one page, US Letter) |
+|---|---|
+| <img src="docs/product/label-gh-0001.png" alt="Device label gh-0001" width="360"> | <img src="docs/product/quick-start-gh-0001.png" alt="Quick-start card gh-0001" width="360"> |
+| [label-gh-0001.pdf](docs/product/label-gh-0001.pdf) | [quick-start-gh-0001.pdf](docs/product/quick-start-gh-0001.pdf) |
+
+The quick-start card shows what the kit does, the Device ID with a QR code to our set-up guide (`https://github.com/Rohina2/Smart-GreenHouse-Instructions`), the box contents, safety checks before powering on, the five steps (place the unit, fill the reservoir to the marked line, plug in both adapters, provision it from the README, open the dashboard) and how the unit works on its own (control rules, cooldown, alarms).
+
+To print the label and card for another unit:
+
+```bash
+pip install "qrcode[pil]" reportlab svglib
+python docs/product/make_print_materials.py --device-id gh-0042
+```
+
+Print the PDFs at 100 % (no "fit to page").
 
 # Provision a New Unit
 
@@ -656,7 +679,7 @@ The files in `iot/` are reference copies for reading only, with `REGION` and `AC
 | Athena query on the curated table | ![Athena](docs/img/d3-athena.png) |
 | Athena query result | <img width="600" alt="Athena query result" src="https://github.com/user-attachments/assets/26d33f37-74e2-46e9-84eb-53dd93d912d1" /> |
 | Nightly trigger activated | ![Trigger](docs/img/d3-glue-trigger.png) |
-| Nightly runs on Dec 8, 9 and 10 | ![Nightly runs](docs/img/d3-glue-nightly-runs.png) |
+| Nightly run of `gh-0001-curate` on Dec 8 (started 00:36, succeeded) | ![Nightly run on Dec 8](docs/img/d3-glue-nightly-runs.png) |
 
 ## 7. Grafana Dashboard
 
