@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" width="760" height="700">
+  <title>Smart greenhouse logo</title>
+  <g fill="none" stroke="#173F35" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="40,260 380,40 720,260 720,650 40,650" stroke-width="24"/>
+    <polyline points="380,650 380,415" stroke-width="18"/>
+    <polyline points="380,420 248,330" stroke-width="18"/>
+    <polyline points="380,420 497,278" stroke-width="18"/>
+  </g>
+  <circle cx="371" cy="335" r="52" fill="#8C8B45"/>
+</svg>
